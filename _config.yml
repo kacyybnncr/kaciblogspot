@@ -7,7 +7,7 @@
 # --- Identité du site ---------------------------------------
 title: "Le blog de Kaci"
 subtitle: "Lectures, idées et découvertes"
-description: "Le blog de Kaci : des articles et des lectures qui m'ont marqué, résumés et partagés."
+description: "Le blog de Kaci : des idées, des réflexions et des découvertes."
 locale: "fr-FR"
 timezone: Europe/Paris
 
@@ -31,7 +31,7 @@ og_image: "/assets/images/avatar.png"
 author:
   name: "Kaci"
   avatar: "/assets/images/avatar.svg"
-  bio: "Étudiant en informatique. Je partage ici les articles et les idées qui m'ont marqué."
+  bio: "Étudiant en informatique. Je partage ici des idées, des réflexions et des découvertes."
   links:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
