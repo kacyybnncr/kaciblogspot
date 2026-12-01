@@ -2,7 +2,8 @@
 main:
   - title: "Articles"
     url: /articles/
-  - title: "Catégories"
-    url: /categories/
   - title: "À propos"
     url: /a-propos/
+  # Pour remettre les catégories dans le menu, enlève les # des deux lignes suivantes :
+  # - title: "Catégories"
+  #   url: /categories/
