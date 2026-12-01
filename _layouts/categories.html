@@ -7,11 +7,11 @@ layout: default
     {{ content }}
   </header>
 
-  {%- assign categories = site.categories | sort %}
-  {%- for categorie in categories %}
-  <section class="group" id="{{ categorie[0] | slugify }}">
-    <h2 class="group__label">{{ categorie[0] }}</h2>
-    {%- for post in categorie[1] %}
+  {%- assign liste_categories = site.categories | sort %}
+  {%- for groupe in liste_categories %}
+  <section class="group" id="{{ groupe[0] | slugify }}">
+    <h2 class="group__label">{{ groupe[0] }}</h2>
+    {%- for post in groupe[1] %}
     {% include post-entry.html post=post %}
     {%- endfor %}
   </section>

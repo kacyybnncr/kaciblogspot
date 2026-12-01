@@ -17,8 +17,8 @@ layout: default
     <div class="post__aside-inner">
       <div class="post__meta">
         {%- if page.categories.size > 0 %}
-        {%- assign categorie = page.categories | first %}
-        <p><a href="{{ '/categories/' | relative_url }}#{{ categorie | slugify }}">{{ categorie }}</a></p>
+        {%- assign article_categorie = page.categories | first %}
+        <p><a href="{{ '/categories/' | relative_url }}#{{ article_categorie | slugify }}">{{ article_categorie }}</a></p>
         {%- endif %}
         <p>{% include date-fr.html date=page.date %}</p>
         <p>{% include reading-time.html content=content %}</p>

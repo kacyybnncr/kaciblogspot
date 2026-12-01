@@ -2,8 +2,8 @@
   <div class="entry__margin">
     <p>{% include date-fr.html date=include.post.date %}</p>
     {%- if include.post.categories.size > 0 %}
-    {%- assign categorie = include.post.categories | first %}
-    <p><a href="{{ '/categories/' | relative_url }}#{{ categorie | slugify }}">{{ categorie }}</a></p>
+    {%- assign entree_categorie = include.post.categories | first %}
+    <p><a href="{{ '/categories/' | relative_url }}#{{ entree_categorie | slugify }}">{{ entree_categorie }}</a></p>
     {%- endif %}
     <p>{% include reading-time.html content=include.post.content %}</p>
   </div>
