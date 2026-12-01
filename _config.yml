@@ -1,11 +1,100 @@
-title: Le blog de Kaci
-description: Articles et lectures que je partage
-lang: fr
+# =============================================================
+#  Réglages du blog
+#  Après une modification, GitHub reconstruit le site tout seul
+#  (1 à 2 minutes).
+# =============================================================
+
+# --- Identité du site ---------------------------------------
+title: "Le blog de Kaci"
+subtitle: "Lectures, idées et découvertes"
+description: "Le blog de Kaci : des articles et des lectures qui m'ont marqué, résumés et partagés."
+locale: "fr-FR"
 timezone: Europe/Paris
-theme: minima
-url: https://kacyybnncr.github.io
-baseurl: /kaciblogspot
-minima:
-  date_format: "%d/%m/%Y"
+
+# --- Adresse du site (ne pas modifier) ------------------------
+url: "https://kacyybnncr.github.io"
+baseurl: "/kaciblogspot"
+repository: "kacyybnncr/kaciblogspot"
+
+# --- Thème ----------------------------------------------------
+remote_theme: "mmistakes/minimal-mistakes@4.28.1"
+# Couleurs : default, air, aqua, contrast, dark, dirt, neon, mint, plum, sunrise
+minimal_mistakes_skin: "default"
+search: true
+breadcrumbs: false
+enable_copy_code_button: true
+date_format: "%d/%m/%Y"
+words_per_minute: 200
+og_image: "/assets/images/avatar.png"
+
+# --- L'auteur (affiché à gauche des articles) ----------------
+author:
+  name: "Kaci"
+  avatar: "/assets/images/avatar.svg"
+  bio: "Étudiant en informatique. Je partage ici les articles et les idées qui m'ont marqué."
+  links:
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/kacyybnncr"
+    # Pour ajouter Instagram, enlève les # des deux lignes suivantes et mets ton lien :
+    # - label: "Instagram"
+    #   icon: "fab fa-fw fa-instagram"
+    #   url: "https://instagram.com/tonpseudo"
+
+# --- Bas de page ----------------------------------------------
+footer:
+  links:
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/kacyybnncr"
+
+# --- Réglages par défaut des articles et des pages ------------
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: single
+      author_profile: true
+      read_time: true
+      show_date: true
+      share: true
+      related: true
+  - scope:
+      path: "_pages"
+      type: pages
+    values:
+      layout: single
+      author_profile: true
+
+# --- Pages d'archives -----------------------------------------
+category_archive:
+  type: liquid
+  path: /categories/
+tag_archive:
+  type: liquid
+  path: /tags/
+
+# --- Page d'accueil : nombre d'articles par page ---------------
+paginate: 6
+paginate_path: /page:num/
+
+# --- Technique (pas besoin d'y toucher) -----------------------
+markdown: kramdown
+kramdown:
+  input: GFM
+permalink: /:year/:month/:title/
+include:
+  - _pages
 exclude:
   - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+plugins:
+  - jekyll-remote-theme
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-gist
+  - jekyll-feed
+  - jekyll-include-cache
