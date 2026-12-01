@@ -1,0 +1,19 @@
+---
+layout: default
+---
+<div class="wrap margin-rule archive">
+  <header class="archive__head">
+    <h1 class="archive__title">{{ page.title }}</h1>
+    {{ content }}
+  </header>
+
+  {%- assign mots_cles = site.tags | sort %}
+  {%- for mot in mots_cles %}
+  <section class="group" id="{{ mot[0] | slugify }}">
+    <h2 class="group__label">{{ mot[0] }}</h2>
+    {%- for post in mot[1] %}
+    {% include post-entry.html post=post %}
+    {%- endfor %}
+  </section>
+  {%- endfor %}
+</div>

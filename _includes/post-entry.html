@@ -1,0 +1,19 @@
+<article class="entry{% if include.featured %} entry--featured{% endif %}">
+  <div class="entry__margin">
+    <p>{% include date-fr.html date=include.post.date %}</p>
+    {%- if include.post.categories.size > 0 %}
+    {%- assign categorie = include.post.categories | first %}
+    <p><a href="{{ '/categories/' | relative_url }}#{{ categorie | slugify }}">{{ categorie }}</a></p>
+    {%- endif %}
+    <p>{% include reading-time.html content=include.post.content %}</p>
+  </div>
+  <div class="entry__main">
+    <h2 class="entry__title"><a href="{{ include.post.url | relative_url }}">{% include typo.html texte=include.post.title %}</a></h2>
+    {%- if include.post.excerpt %}
+    <p class="entry__excerpt">{% assign extrait = include.post.excerpt | strip_html | strip | truncatewords: 45 %}{% include typo.html texte=extrait %}</p>
+    {%- endif %}
+    {%- if include.featured %}
+    <p class="entry__cta"><a href="{{ include.post.url | relative_url }}">Lire l’article</a></p>
+    {%- endif %}
+  </div>
+</article>

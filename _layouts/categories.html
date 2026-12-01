@@ -1,0 +1,19 @@
+---
+layout: default
+---
+<div class="wrap margin-rule archive">
+  <header class="archive__head">
+    <h1 class="archive__title">{{ page.title }}</h1>
+    {{ content }}
+  </header>
+
+  {%- assign categories = site.categories | sort %}
+  {%- for categorie in categories %}
+  <section class="group" id="{{ categorie[0] | slugify }}">
+    <h2 class="group__label">{{ categorie[0] }}</h2>
+    {%- for post in categorie[1] %}
+    {% include post-entry.html post=post %}
+    {%- endfor %}
+  </section>
+  {%- endfor %}
+</div>

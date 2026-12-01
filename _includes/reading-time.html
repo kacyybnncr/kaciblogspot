@@ -1,0 +1,4 @@
+{%- assign mots = include.content | strip_html | number_of_words -%}
+{%- assign minutes = mots | plus: 199 | divided_by: 200 -%}
+{%- if minutes < 1 -%}{%- assign minutes = 1 -%}{%- endif -%}
+{{ minutes }} min de lecture

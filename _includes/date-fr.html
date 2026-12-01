@@ -1,0 +1,8 @@
+{%- comment -%}
+  Affiche une date en français : « 1er décembre 2026 ».
+  Utilisation : {% include date-fr.html date=page.date %}
+{%- endcomment -%}
+{%- assign jour = include.date | date: "%-d" -%}
+{%- assign index_mois = include.date | date: "%-m" | minus: 1 -%}
+{%- assign mois = "janvier,février,mars,avril,mai,juin,juillet,août,septembre,octobre,novembre,décembre" | split: "," -%}
+<time datetime="{{ include.date | date_to_xmlschema }}">{% if jour == "1" %}1er{% else %}{{ jour }}{% endif %} {{ mois[index_mois] }} {{ include.date | date: "%Y" }}</time>

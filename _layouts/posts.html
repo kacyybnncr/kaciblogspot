@@ -1,0 +1,22 @@
+---
+layout: default
+---
+<div class="wrap margin-rule archive">
+  <header class="archive__head">
+    <h1 class="archive__title">{{ page.title }}</h1>
+    {{ content }}
+  </header>
+
+  {%- assign par_annee = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
+  {%- for annee in par_annee %}
+  <section class="group">
+    <h2 class="group__label">{{ annee.name }}</h2>
+    {%- for post in annee.items %}
+    {% include post-entry.html post=post %}
+    {%- endfor %}
+  </section>
+  {%- endfor %}
+  {%- if site.posts.size == 0 %}
+  <p class="empty">Le premier article arrive bientôt.</p>
+  {%- endif %}
+</div>

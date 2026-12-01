@@ -1,0 +1,84 @@
+---
+layout: default
+---
+{%- assign chapeau = page.excerpt | strip_html | strip %}
+{%- assign premier_paragraphe = content | split: "</p>" | first | strip_html | strip %}
+<div class="reading-progress" aria-hidden="true"><span></span></div>
+
+<article class="post wrap margin-rule"{% if page.dir %} dir="{{ page.dir }}"{% endif %}>
+  <header class="post__head">
+    <h1 class="post__title">{% include typo.html texte=page.title %}</h1>
+    {%- if chapeau != "" and chapeau != premier_paragraphe %}
+    <p class="post__lead">{% include typo.html texte=chapeau %}</p>
+    {%- endif %}
+  </header>
+
+  <aside class="post__aside">
+    <div class="post__aside-inner">
+      <div class="post__meta">
+        {%- if page.categories.size > 0 %}
+        {%- assign categorie = page.categories | first %}
+        <p><a href="{{ '/categories/' | relative_url }}#{{ categorie | slugify }}">{{ categorie }}</a></p>
+        {%- endif %}
+        <p>{% include date-fr.html date=page.date %}</p>
+        <p>{% include reading-time.html content=content %}</p>
+      </div>
+      <details class="toc" hidden>
+        <summary>Sommaire</summary>
+        <ul></ul>
+      </details>
+    </div>
+  </aside>
+
+  <div class="post__body">
+    {%- if page.source.lien %}
+    <aside class="source-box">
+      <p class="source-box__label">Article original</p>
+      <p>
+        <a href="{{ page.source.lien }}" target="_blank" rel="noopener"><span dir="auto">{{ page.source.titre | default: page.source.lien }}</span></a>
+        {%- if page.source.auteur %}<br>par <span dir="auto">{{ page.source.auteur }}</span>{% endif %}
+        {%- if page.source.site %}, {{ page.source.site }}{% endif %}
+        {%- if page.source.date %}, {% include date-fr.html date=page.source.date %}{% endif %}
+      </p>
+    </aside>
+    {%- endif %}
+
+    <div class="prose"{% if page.lang %} lang="{{ page.lang }}"{% endif %}>
+      {{ content }}
+    </div>
+
+    <footer class="post__foot">
+      {%- if page.tags.size > 0 %}
+      <p class="post__tags">Mots-clés :
+        {%- for tag in page.tags %}
+        <a href="{{ '/tags/' | relative_url }}#{{ tag | slugify }}">{{ tag }}</a>{% unless forloop.last %},{% endunless %}
+        {%- endfor %}
+      </p>
+      {%- endif %}
+
+      <p class="post__share">
+        <button class="share" type="button">Partager l’article</button>
+        <span class="share-status" role="status" aria-live="polite"></span>
+      </p>
+
+      <div class="author">
+        <img src="{{ site.author.avatar | relative_url }}" alt="" width="48" height="48">
+        <div>
+          <p class="author__name">{{ site.author.name }}</p>
+          <p>{{ site.author.bio }} <a href="{{ '/a-propos/' | relative_url }}">En savoir plus</a></p>
+        </div>
+      </div>
+
+      {%- if page.previous or page.next %}
+      <nav class="post-nav" aria-label="Autres articles">
+        {%- if page.previous %}
+        <a class="post-nav__prev" href="{{ page.previous.url | relative_url }}"><span>Article précédent</span>{{ page.previous.title }}</a>
+        {%- endif %}
+        {%- if page.next %}
+        <a class="post-nav__next" href="{{ page.next.url | relative_url }}"><span>Article suivant</span>{{ page.next.title }}</a>
+        {%- endif %}
+      </nav>
+      {%- endif %}
+    </footer>
+  </div>
+</article>

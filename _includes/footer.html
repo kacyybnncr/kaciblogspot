@@ -1,0 +1,15 @@
+<footer class="site-footer">
+  <div class="wrap site-footer__inner">
+    <a class="brand brand--small" href="{{ '/' | relative_url }}">
+      <img src="{{ site.author.avatar | relative_url }}" alt="" width="28" height="28">
+      <span>{{ site.title }}</span>
+    </a>
+    <ul class="site-footer__links">
+      <li><a href="{{ '/a-propos/' | relative_url }}">À propos</a></li>
+      {%- for link in site.footer.links %}
+      <li><a href="{{ link.url }}">{{ link.label }}</a></li>
+      {%- endfor %}
+      <li><a href="{{ '/feed.xml' | relative_url }}">Flux RSS</a></li>
+    </ul>
+  </div>
+</footer>

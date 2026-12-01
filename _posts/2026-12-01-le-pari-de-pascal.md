@@ -3,7 +3,7 @@ title: "Le pari de Pascal : pourquoi je n'y crois pas"
 date: 2026-12-01 02:30:00 +0100
 categories: [Philosophie]
 tags: [Pascal, religion, foi, Marc Aurèle]
-excerpt: "L'argument qu'on entend le plus quand on parle de foi. Avec tout le respect que j'ai pour Pascal, je pense qu'il ne tient pas."
+excerpt: "C'est l'argument préféré de beaucoup de croyants. Voici trois raisons pour lesquelles il ne tient pas, et le pari que je ferais à la place."
 ---
 
 Quand on discute de la foi avec quelqu'un, l'argument qui revient le plus souvent est le pari de Pascal. C'est aussi l'un des rares points sur lesquels des croyants de toutes les confessions tombent d'accord.
@@ -66,7 +66,7 @@ Ces réponses sont solides, mais aucune ne sauve le pari tel qu'on l'entend dans
 
 Alors, quel est le bon pari ? Pour moi, c'est le pari moral. Il circule partout sous cette forme :
 
-> « Vis une vie bonne. S'il existe des dieux et qu'ils sont justes, ils ne se soucieront pas de ta dévotion mais t'accueilleront pour les vertus de ta vie. S'il existe des dieux injustes, tu ne dois pas les adorer. Et s'il n'y a pas de dieux, tu seras parti, mais tu auras vécu une vie noble qui restera dans la mémoire de ceux que tu aimes. »
+> Vis une vie bonne. S'il existe des dieux et qu'ils sont justes, ils ne se soucieront pas de ta dévotion mais t'accueilleront pour les vertus de ta vie. S'il existe des dieux injustes, tu ne dois pas les adorer. Et s'il n'y a pas de dieux, tu seras parti, mais tu auras vécu une vie noble qui restera dans la mémoire de ceux que tu aimes.
 
 On attribue souvent ce texte à l'empereur Marc Aurèle. C'est faux : il ne figure pas dans ses *Pensées* ([source](https://sententiaeantiquae.com/tag/aurelius/)). Le vrai passage, au livre II (§ 11), dit même autre chose : Marc Aurèle y affirme que les dieux existent et se soucient des affaires humaines ([source](https://wist.info/marcus-aureleus/)).
 

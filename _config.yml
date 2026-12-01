@@ -8,7 +8,8 @@
 title: "Le blog de Kaci"
 subtitle: "Lectures, idées et découvertes"
 description: "Le blog de Kaci : des idées, des réflexions et des découvertes."
-locale: "fr-FR"
+lang: "fr"
+locale: "fr_FR"
 timezone: Europe/Paris
 
 # --- Adresse du site (ne pas modifier) ------------------------
@@ -16,37 +17,23 @@ url: "https://kacyybnncr.github.io"
 baseurl: "/kaciblogspot"
 repository: "kacyybnncr/kaciblogspot"
 
-# --- Thème ----------------------------------------------------
-remote_theme: "mmistakes/minimal-mistakes@4.28.1"
-# Couleurs : default, air, aqua, contrast, dark, dirt, neon, mint, plum, sunrise
-minimal_mistakes_skin: "default"
-search: true
-breadcrumbs: false
-enable_copy_code_button: true
-date_format: "%d/%m/%Y"
-words_per_minute: 200
-og_image: "/assets/images/avatar.png"
+# --- Image affichée quand on partage un lien du blog ----------
+logo: "/assets/images/avatar.png"
 
-# --- L'auteur (affiché à gauche des articles) ----------------
+# --- L'auteur --------------------------------------------------
 author:
   name: "Kaci"
   avatar: "/assets/images/avatar.svg"
   bio: "Étudiant en informatique. Je partage ici des idées, des réflexions et des découvertes."
-  links:
-    - label: "GitHub"
-      icon: "fab fa-fw fa-github"
-      url: "https://github.com/kacyybnncr"
-    # Pour ajouter Instagram, enlève les # des deux lignes suivantes et mets ton lien :
-    # - label: "Instagram"
-    #   icon: "fab fa-fw fa-instagram"
-    #   url: "https://instagram.com/tonpseudo"
 
-# --- Bas de page ----------------------------------------------
+# --- Liens du bas de page ---------------------------------------
 footer:
   links:
     - label: "GitHub"
-      icon: "fab fa-fw fa-github"
       url: "https://github.com/kacyybnncr"
+    # Pour ajouter Instagram, enlève les # des deux lignes suivantes et mets ton lien :
+    # - label: "Instagram"
+    #   url: "https://instagram.com/tonpseudo"
 
 # --- Réglages par défaut des articles et des pages ------------
 defaults:
@@ -54,26 +41,13 @@ defaults:
       path: ""
       type: posts
     values:
-      layout: single
-      author_profile: true
-      read_time: true
-      show_date: true
-      share: true
-      related: true
+      layout: post
+      image: "/assets/images/avatar.png"
   - scope:
       path: "_pages"
       type: pages
     values:
-      layout: single
-      author_profile: true
-
-# --- Pages d'archives -----------------------------------------
-category_archive:
-  type: liquid
-  path: /categories/
-tag_archive:
-  type: liquid
-  path: /tags/
+      layout: page
 
 # --- Page d'accueil : nombre d'articles par page ---------------
 paginate: 6
@@ -92,9 +66,7 @@ exclude:
   - Gemfile.lock
   - vendor
 plugins:
-  - jekyll-remote-theme
   - jekyll-paginate
   - jekyll-sitemap
-  - jekyll-gist
   - jekyll-feed
-  - jekyll-include-cache
+  - jekyll-seo-tag

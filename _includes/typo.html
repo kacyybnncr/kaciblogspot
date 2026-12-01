@@ -1,0 +1,6 @@
+{%- comment -%}
+  Typographie française pour les titres et chapeaux : apostrophes courbes
+  et espaces insécables avant : ; ! ? » et après «.
+  Utilisation : {% include typo.html texte=page.title %}
+{%- endcomment -%}
+{{ include.texte | smartify | replace: " :", " :" | replace: " ;", " ;" | replace: " !", " !" | replace: " ?", " ?" | replace: "« ", "« " | replace: " »", " »" }}
