@@ -1,0 +1,11 @@
+title: Le blog de Kaci
+description: Articles et lectures que je partage
+lang: fr
+timezone: Europe/Paris
+theme: minima
+url: https://kacyybnncr.github.io
+baseurl: /kaciblogspot
+minima:
+  date_format: "%d/%m/%Y"
+exclude:
+  - README.md
